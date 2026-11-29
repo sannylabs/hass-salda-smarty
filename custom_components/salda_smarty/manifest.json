@@ -1,0 +1,12 @@
+{
+  "domain": "salda_smarty",
+  "name": "Salda Smarty (Modbus)",
+  "codeowners": ["@sannylabs"],
+  "config_flow": true,
+  "documentation": "https://github.com/sannylabs/hass-salda-smarty",
+  "integration_type": "device",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/sannylabs/hass-salda-smarty/issues",
+  "requirements": [],
+  "version": "0.2.8"
+}
