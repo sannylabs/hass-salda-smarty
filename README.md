@@ -7,6 +7,14 @@ everyday controls and user/adjuster settings. No extra Python packages.
 
 An unofficial project, not affiliated with or endorsed by Salda.
 
+## Screenshots
+
+A dashboard built from the integration's entities (tile, history-graph and markdown cards).
+
+| Overview | Settings |
+|---|---|
+| ![Overview: fan speed, boost, alarms, temperatures, airflow and 24-hour graphs](docs/overview.png) | ![Settings: setpoints, season, night cooling, fan power per speed, maintenance, weekly schedule and alarm log](docs/settings.png) |
+
 ## What you get compared with the built-in integration
 
 | | Built-in Smarty | `salda_smarty` |
