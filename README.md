@@ -9,11 +9,11 @@ An unofficial project, not affiliated with or endorsed by Salda.
 
 ## Screenshots
 
-A dashboard built from the integration's entities (tile, history-graph and markdown cards).
+A dashboard built from the integration's entities (tile, history-graph and markdown cards). Its
+second view, with setpoints, season, night cooling, fan power, the weekly schedule and the alarm log:
+[Settings screenshot](docs/settings.png).
 
-| Overview | Settings |
-|---|---|
-| ![Overview: fan speed, boost, alarms, temperatures, airflow and 24-hour graphs](docs/overview.png) | ![Settings: setpoints, season, night cooling, fan power per speed, maintenance, weekly schedule and alarm log](docs/settings.png) |
+![Overview: fan speed, boost, alarms, temperatures, airflow and 24-hour graphs](docs/overview.png)
 
 ## What you get compared with the built-in integration
 
